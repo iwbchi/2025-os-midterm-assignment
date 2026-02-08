@@ -36,7 +36,6 @@ CMakeCache.txt
 CMakeFiles/
 cmake_install.cmake
 CTestTestfile.cmake
-Makefile
 
 # ===== Makefile補助 =====
 *.depend
