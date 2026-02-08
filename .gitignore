@@ -1,0 +1,56 @@
+# ===== コンパイル生成物 =====
+*.o
+*.obj
+*.lo
+*.la
+*.a
+*.lib
+*.so
+*.so.*
+*.dll
+*.dylib
+*.exe
+*.out
+*.app
+
+# ===== 実行ファイル（拡張子なしも除外したい場合）=====
+main
+a.out
+
+# ===== デバッグ・プロファイラ =====
+*.dSYM/
+*.su
+*.gcno
+*.gcda
+*.gcov
+gmon.out
+
+# ===== ビルドディレクトリ =====
+build/
+build-*/
+cmake-build-*/
+out/
+
+# ===== CMake =====
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+Makefile
+
+# ===== Makefile補助 =====
+*.depend
+
+# ===== IDE / エディタ =====
+.vscode/
+.idea/
+*.code-workspace
+
+# ===== OS依存 =====
+.DS_Store
+Thumbs.db
+
+# ===== 一時ファイル =====
+*~
+*.swp
+*.swo
